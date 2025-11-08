@@ -1,0 +1,10 @@
+# Ignore Python virtual environment
+venv/
+backend/venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Node modules
+node_modules/
