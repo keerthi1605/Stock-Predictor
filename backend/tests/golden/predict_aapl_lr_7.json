@@ -1,0 +1,22 @@
+{
+  "symbol": "AAPL",
+  "current_price": 200.0,
+  "predicted_price": 61.82,
+  "price_change": -69.09,
+  "confidence": "65%",
+  "explanation": "Technical analysis shows strong bullish trend from moving averages, RSI indicates overbought conditions, neutral trading volume. Projecting price movement over 7 trading days based on multiple indicator convergence.",
+  "prediction_date": "2025-11-09T00:14:34.955798",
+  "model_used": "lr",
+  "prediction_horizon_days": 7,
+  "market_indicators": {
+    "sma_20": 194.75,
+    "sma_50": 187.25,
+    "rsi": 100,
+    "macd": 4.0741,
+    "macd_signal": 4.0741,
+    "bb_upper": 200.52,
+    "bb_lower": 188.98,
+    "volatility": 0.0148
+  },
+  "response_time_seconds": 0.01
+}
